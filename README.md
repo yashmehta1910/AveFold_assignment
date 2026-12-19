@@ -140,7 +140,6 @@ Update this checklist after performing the actual tests:
 - [x] Copy-email functionality verified.
 - [x] Live clock verified.
 - [x] Browser console checked for errors.
-- [x] Screenshots captured.
 
 
 ## 🌐 Live Demo
