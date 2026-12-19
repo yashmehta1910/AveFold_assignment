@@ -120,6 +120,7 @@ Test the webpage in:
 - Google Chrome
 - Microsoft Edge
 - Mozilla Firefox
+- Brave
 
 ### Accessibility Checks
 
@@ -147,9 +148,18 @@ Update this checklist after performing the actual tests:
 
 ## 🌐 Live Demo
 
-**Live Website:** [Add your GitHub Pages URL here]
+**Live Website:** 
 
-**GitHub Repository:** [Add your repository URL here]
+```bash
+https://yashmehta1910.github.io/AveFold_assignment/
+```
+
+**GitHub Repository:** 
+
+```bash
+https://github.com/yashmehta1910
+```
+
 
 ## 🎨 Design Approach
 
@@ -162,24 +172,9 @@ The portfolio uses a modern developer-focused visual style with:
 - Clean typography and consistent spacing.
 - Responsive layouts and interactive hover effects.
 
-## 🔮 Future Improvements
-
-Potential enhancements include:
-
-- Add a downloadable resume.
-- Add a dedicated projects section.
-- Include social media and GitHub profile links.
-- Add contact form functionality.
-- Improve animations and micro-interactions.
-- Add more accessibility improvements.
-
 ## 👩‍💻 Author
 
-**Kriti**
-
-Aspiring Software Developer
-
-**Technical Skills:** HTML, CSS, JavaScript
+**Yash Kumar Mehta**
 
 ## 📄 License
 
