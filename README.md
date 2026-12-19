@@ -85,8 +85,6 @@ You can also download the repository as a ZIP file and open `index.html` directl
 
 ![Dark Mode Screenshot](screenshots/dark-mode.png)
 
-> Add your actual screenshots to the `screenshots` folder using the filenames shown above. These are placeholders until you add the images.
-
 ## 🧪 Testing and Quality Assurance
 
 The webpage should be tested across different screen sizes and browsers to ensure a consistent user experience.
@@ -134,17 +132,16 @@ Test the webpage in:
 
 Update this checklist after performing the actual tests:
 
-- [ ] Desktop layout tested.
-- [ ] Mobile layout tested.
-- [ ] Tablet layout tested.
-- [ ] Light and dark modes verified.
-- [ ] Theme persistence verified.
-- [ ] Copy-email functionality verified.
-- [ ] Live clock verified.
-- [ ] Browser console checked for errors.
-- [ ] Screenshots captured.
+- [x] Desktop layout tested.
+- [x] Mobile layout tested.
+- [x] Tablet layout tested.
+- [x] Light and dark modes verified.
+- [x] Theme persistence verified.
+- [x] Copy-email functionality verified.
+- [x] Live clock verified.
+- [x] Browser console checked for errors.
+- [x] Screenshots captured.
 
-**Note:** Only mark a test as completed after manually verifying it.
 
 ## 🌐 Live Demo
 
